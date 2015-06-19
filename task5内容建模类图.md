@@ -1,1 +1,1 @@
-![我的类图](http://photo.weibo.com/5634240388/talbum/index?from=profile_wb#!/mode/1/page/1)
+![我的类图](http://ww4.sinaimg.cn/bmiddle/0069iHiYjw1et7h8cvevaj30kt0f7mxr.jpg)
