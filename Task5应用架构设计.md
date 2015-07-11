@@ -7,8 +7,8 @@ MDA框架如图，包含服饰搭配建议网站的各部分CIM模型，PIM模�
 ![](http://d.pcs.baidu.com/thumbnail/ff1e1425a12663b83d65b9db7c7c5a89?fid=1627970002-250528-198459441568841&time=1436590800&rt=sh&sign=FDTAER-DCb740ccc5511e5e8fedcff06b081203-BOCNx3mUkm4EPg5dEiomPw9%2BxAc%3D&expires=2h&prisign=unkown&chkv=0&chkbd=0&chkpc=&size=c850_u580&quality=100)
 
 ## **集成架构**
-   # 系统的集成架构设计如下图所示。
-       ## 外部系统有支付系统，服装系统，天气系统以及其他一些系统。
-       ## 核心的应用层是运行系统，天气中心，电子商务，服装中心以及系统管理
+系统的集成架构设计如下图所示。
+外部系统有支付系统，服装系统，天气系统以及其他一些系统。
+核心的应用层是运行系统，天气中心，电子商务，服装中心以及系统管理
 
 ![](http://ww1.sinaimg.cn/bmiddle/d78ad5cejw1etyt9hltmnj20mq0f8wit.jpg)
