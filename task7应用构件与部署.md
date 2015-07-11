@@ -233,7 +233,7 @@ init:function(setting){
 }
 
 } //end ddsmoothmenu variable
-1. css文件夹
+* css文件夹
 > ddsmothmenu文件
 .ddsmoothmenu{
     font: bold 14px Arial;
