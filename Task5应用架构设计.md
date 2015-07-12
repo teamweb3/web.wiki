@@ -12,3 +12,4 @@ MDA框架如图，包含服饰搭配建议网站的各部分CIM模型，PIM模�
 核心的应用层是运行系统，天气中心，电子商务，服装中心以及系统管理
 
 ![](http://ww1.sinaimg.cn/bmiddle/d78ad5cejw1etyt9hltmnj20mq0f8wit.jpg)
+![](http://b185.photo.store.qq.com/psb?/V10lXXPe0iN8V7/HMsMs19jJJ68h.plub4h2N95yFClcD54xf6zzrUChN0!/c/dCyiUm67JwAA&bo=NQP0ATUD9AEDCC0!)
